@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manhole 1",
+        "type": "manhole"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0456,
+          42.3314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Water Main",
+        "type": "water"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.0456,
+            42.3314
+          ],
+          [
+            -83.0466,
+            42.3324
+          ],
+          [
+            -83.0476,
+            42.3314
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Service Area",
+        "type": "electric"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.05,
+              42.33
+            ],
+            [
+              -83.04,
+              4.33
+            ],
+            [
+              -83.04,
+              42.34
+            ],
+            [
+              -83.05,
+              42.34
+            ],
+            [
+              -83.05,
+              42.33
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
